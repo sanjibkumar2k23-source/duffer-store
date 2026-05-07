@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Investor ke liye font aur clean look */
+body {
+  background: white;
+  color: black;
+  font-family: sans-serif;
+}
